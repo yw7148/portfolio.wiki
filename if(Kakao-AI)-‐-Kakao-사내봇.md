@@ -20,4 +20,5 @@ Multi-turn: 대화 이어가기
  > 이어지는 대화인 경우 새로운 검색이 필요한 지 판단하여 불필요하게 메모리를 잡지 않도록함
 
 ![image](https://github.com/user-attachments/assets/a799236b-3eba-494e-98d5-2cc0588cf3ca)
+![image](https://github.com/user-attachments/assets/bc9bda77-03ef-4729-9d68-1a0a65a8bea8)
 
